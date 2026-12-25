@@ -1,0 +1,499 @@
+[
+  {
+    "skill": "docker",
+    "category": "DevOps & Deployment",
+    "roadmap": "Learn Dockerfile basics, images, containers, volumes, and docker-compose.",
+    "project_idea": "Containerize your FastAPI backend + Streamlit frontend using docker-compose.",
+    "resume_tip": "Containerized a multi-service ML web app using Docker and docker-compose, cutting environment setup time by 80%."
+  },
+  {
+    "skill": "kubernetes",
+    "category": "DevOps & Deployment",
+    "roadmap": "Understand pods, deployments, services, ConfigMaps, and basic autoscaling (HPA).",
+    "project_idea": "Deploy your containerized FastAPI matcher service on a local Minikube/Kind cluster.",
+    "resume_tip": "Orchestrated containerized inference microservices using Kubernetes with automated rolling updates."
+  },
+  {
+    "skill": "ci/cd",
+    "category": "DevOps & Deployment",
+    "roadmap": "Master GitHub Actions workflows for automated linting, pytest runs, and Docker builds.",
+    "project_idea": "Add a GitHub Actions pipeline that runs unit tests on every push to main.",
+    "resume_tip": "Built CI/CD pipelines with GitHub Actions to automate testing and deployment, reducing manual release errors."
+  },
+  {
+    "skill": "terraform",
+    "category": "DevOps & IaC",
+    "roadmap": "Learn providers, resources, state files, variables, and reusable modules.",
+    "project_idea": "Provision an S3 bucket and EC2 instance for your AI portal using Terraform.",
+    "resume_tip": "Automated cloud infrastructure provisioning using Terraform Infrastructure-as-Code modules."
+  },
+  {
+    "skill": "linux",
+    "category": "DevOps & Systems",
+    "roadmap": "Master shell commands, permissions, SSH, cron jobs, process management, and bash scripting.",
+    "project_idea": "Write a bash script to automate virtual environment setup, testing, and API startup.",
+    "resume_tip": "Managed Linux server environments and automated deployment workflows using Bash scripting."
+  },
+  {
+    "skill": "nginx",
+    "category": "DevOps & Networking",
+    "roadmap": "Learn reverse proxying, SSL termination, load balancing, and static file serving.",
+    "project_idea": "Put Nginx in front of your FastAPI and Streamlit containers as a reverse proxy.",
+    "resume_tip": "Configured Nginx as a reverse proxy and load balancer for containerized web services."
+  },
+  {
+    "skill": "prometheus",
+    "category": "Observability & Monitoring",
+    "roadmap": "Learn metrics scraping, counters/gauges/histograms, and PromQL queries.",
+    "project_idea": "Expose request latency and match-count metrics from FastAPI to Prometheus.",
+    "resume_tip": "Implemented API latency and throughput monitoring using Prometheus custom metrics."
+  },
+  {
+    "skill": "grafana",
+    "category": "Observability & Monitoring",
+    "roadmap": "Build dashboards from Prometheus logs, configure panels, and set alert rules.",
+    "project_idea": "Create a real-time Grafana dashboard tracking resume API response times.",
+    "resume_tip": "Visualized service health and ML inference latency using Grafana monitoring dashboards."
+  },
+  {
+    "skill": "aws",
+    "category": "Cloud",
+    "roadmap": "Focus on EC2, S3, Lambda, IAM basics, and ECR for storing Docker images.",
+    "project_idea": "Store uploaded resumes in S3 and run your FastAPI service on an EC2 instance.",
+    "resume_tip": "Deployed scalable ML APIs and object storage pipelines on AWS (EC2, S3, IAM)."
+  },
+  {
+    "skill": "azure",
+    "category": "Cloud",
+    "roadmap": "Learn Azure App Service, Blob Storage, Azure OpenAI Service, and Container Apps.",
+    "project_idea": "Deploy your Streamlit career portal on Azure Container Apps with Blob Storage.",
+    "resume_tip": "Deployed AI web applications and storage workflows using Microsoft Azure services."
+  },
+  {
+    "skill": "gcp",
+    "category": "Cloud",
+    "roadmap": "Focus on Cloud Run, Cloud Storage, BigQuery, and Vertex AI fundamentals.",
+    "project_idea": "Containerize and host your FastAPI matcher on Google Cloud Run.",
+    "resume_tip": "Hosted serverless ML inference endpoints on GCP Cloud Run backed by Cloud Storage."
+  },
+  {
+    "skill": "python",
+    "category": "Programming",
+    "roadmap": "Master OOP, type hints, decorators, generators, async/await, and virtual environments.",
+    "project_idea": "Refactor your matcher pipeline with clean Pydantic models and strict type hints.",
+    "resume_tip": "Engineered modular, type-safe Python applications for NLP ingestion and ML scoring."
+  },
+  {
+    "skill": "fastapi",
+    "category": "Backend Engineering",
+    "roadmap": "Master Pydantic validation, async endpoints, dependency injection, and Swagger docs.",
+    "project_idea": "Expose your hybrid resume matcher as a versioned REST API with rate limiting.",
+    "resume_tip": "Built low-latency REST APIs using FastAPI and Pydantic to serve real-time NLP inference requests."
+  },
+  {
+    "skill": "django",
+    "category": "Backend Engineering",
+    "roadmap": "Learn ORM models, migrations, Django REST Framework (DRF), and authentication.",
+    "project_idea": "Build a user auth + saved match history dashboard using Django REST Framework.",
+    "resume_tip": "Developed secure backend services and relational data APIs using Django REST Framework."
+  },
+  {
+    "skill": "flask",
+    "category": "Backend Engineering",
+    "roadmap": "Understand blueprints, request lifecycle, REST APIs, and Gunicorn deployment.",
+    "project_idea": "Wrap a lightweight skill-normalizer microservice in Flask.",
+    "resume_tip": "Created lightweight Python microservices using Flask and RESTful routing."
+  },
+  {
+    "skill": "node.js",
+    "category": "Backend Engineering",
+    "roadmap": "Learn event loop, async promises, Express.js routing, middleware, and JWT auth.",
+    "project_idea": "Build an Express API gateway that forwards resume uploads to your FastAPI service.",
+    "resume_tip": "Built asynchronous REST API gateways and middleware services using Node.js and Express."
+  },
+  {
+    "skill": "graphql",
+    "category": "Backend & APIs",
+    "roadmap": "Master schemas, queries, mutations, resolvers, and avoiding N+1 queries.",
+    "project_idea": "Add a GraphQL endpoint to fetch matched skills, missing skills, and roadmaps in one query.",
+    "resume_tip": "Designed flexible GraphQL API schemas to consolidate multi-resource client requests."
+  },
+  {
+    "skill": "rest api",
+    "category": "Backend & APIs",
+    "roadmap": "Learn HTTP methods, status codes, pagination, versioning, and OpenAPI docs.",
+    "project_idea": "Document all FastAPI endpoints with example payloads and proper HTTP error codes.",
+    "resume_tip": "Designed well-documented RESTful APIs adhering to OpenAPI specifications and standard HTTP semantics."
+  },
+  {
+    "skill": "celery",
+    "category": "Backend & Async",
+    "roadmap": "Learn background task queues, workers, brokers (Redis/RabbitMQ), and retry policies.",
+    "project_idea": "Offload bulk PDF resume parsing to background Celery workers.",
+    "resume_tip": "Implemented asynchronous background job processing with Celery and Redis for high-throughput PDF parsing."
+  },
+  {
+    "skill": "redis",
+    "category": "Backend & Caching",
+    "roadmap": "Learn key-value caching, TTL expiration, and pub/sub queues.",
+    "project_idea": "Cache computed resume-JD embedding vectors in Redis to speed up repeat queries.",
+    "resume_tip": "Reduced inference latency by caching frequently requested document embeddings in Redis."
+  },
+  {
+    "skill": "rabbitmq",
+    "category": "Backend & Messaging",
+    "roadmap": "Understand queues, exchanges, routing keys, acknowledgments, and dead-letter queues.",
+    "project_idea": "Use RabbitMQ as the broker to queue batch resume matching jobs.",
+    "resume_tip": "Decoupled document ingestion and scoring services using RabbitMQ message queues."
+  },
+  {
+    "skill": "microservices",
+    "category": "System Design",
+    "roadmap": "Learn service boundaries, API gateways, async messaging, and centralized logging.",
+    "project_idea": "Split PDF parsing, ML matching, and RAG retrieval into separate containerized services.",
+    "resume_tip": "Architected modular microservices separating ingestion, ML inference, and RAG retrieval."
+  },
+  {
+    "skill": "system design",
+    "category": "System Design",
+    "roadmap": "Study load balancing, caching, sharding, rate limiting, and horizontal scaling.",
+    "project_idea": "Write an architecture diagram and scaling plan for handling 10,000 resume uploads/day.",
+    "resume_tip": "Designed scalable distributed system architectures incorporating caching, queues, and stateless APIs."
+  },
+  {
+    "skill": "langchain",
+    "category": "GenAI & LLM Apps",
+    "roadmap": "Focus on document loaders, text splitters, prompt templates, chains, and retrievers.",
+    "project_idea": "Build a PDF Q&A chatbot with source citations using LangChain.",
+    "resume_tip": "Developed a RAG pipeline using LangChain and vector embeddings for context-aware document Q&A."
+  },
+  {
+    "skill": "langgraph",
+    "category": "GenAI & Agents",
+    "roadmap": "Understand stateful graphs, nodes, conditional edges, and human-in-the-loop workflows.",
+    "project_idea": "Create a multi-step career coach agent that evaluates a resume and suggests targeted edits.",
+    "resume_tip": "Orchestrated multi-agent workflows with LangGraph to automate iterative resume critique and gap analysis."
+  },
+  {
+    "skill": "rag",
+    "category": "GenAI & LLM Apps",
+    "roadmap": "Master chunking strategies, dense retrieval, reranking, and grounding evaluation.",
+    "project_idea": "Upgrade your matcher with a knowledge-base retriever that suggests tailored skill roadmaps.",
+    "resume_tip": "Architected a Retrieval-Augmented Generation (RAG) engine to deliver hallucination-free career guidance."
+  },
+  {
+    "skill": "openai api",
+    "category": "GenAI & LLM Apps",
+    "roadmap": "Learn chat completions, structured JSON outputs, function calling, and token cost control.",
+    "project_idea": "Add an optional LLM critique layer that rewrites weak resume bullet points.",
+    "resume_tip": "Integrated OpenAI APIs with structured outputs and prompt engineering to automate resume feedback."
+  },
+  {
+    "skill": "prompt engineering",
+    "category": "GenAI & LLM Apps",
+    "roadmap": "Master zero-shot, few-shot, chain-of-thought, system instructions, and output schemas.",
+    "project_idea": "Create versioned prompt templates for generating ATS-friendly bullet point suggestions.",
+    "resume_tip": "Engineered structured prompts with JSON schema constraints to improve LLM output reliability."
+  },
+  {
+    "skill": "fine-tuning",
+    "category": "GenAI & ML",
+    "roadmap": "Study LoRA/QLoRA, dataset formatting (instruction pairs), and evaluation loss tracking.",
+    "project_idea": "Fine-tune a compact open-source LLM with LoRA on resume-to-JD alignment examples.",
+    "resume_tip": "Fine-tuned domain-specific transformer models using LoRA to improve career text classification accuracy."
+  },
+  {
+    "skill": "rlhf",
+    "category": "GenAI & Alignment",
+    "roadmap": "Understand preference datasets, reward modeling, PPO vs DPO, and human feedback loops.",
+    "project_idea": "Collect thumbs-up/down feedback in Streamlit to log preference pairs for model tuning.",
+    "resume_tip": "Designed feedback-collection pipelines aligned with RLHF/DPO principles to iteratively improve AI output quality."
+  },
+  {
+    "skill": "reinforcement learning",
+    "category": "AI & ML",
+    "roadmap": "Learn MDPs, rewards, policies, Q-learning, and policy gradient basics.",
+    "project_idea": "Build a simple multi-armed bandit to optimize recommendation ranking order.",
+    "resume_tip": "Applied reinforcement learning concepts to adaptive recommendation ranking problems."
+  },
+  {
+    "skill": "vector database",
+    "category": "GenAI & Storage",
+    "roadmap": "Learn embeddings indexing (HNSW/IVF), metadata filtering, and hybrid search (BM25 + dense).",
+    "project_idea": "Store resume chunks and job descriptions in FAISS or ChromaDB for semantic retrieval.",
+    "resume_tip": "Implemented semantic search over career documents using dense vector embeddings and cosine similarity."
+  },
+  {
+    "skill": "milvus",
+    "category": "GenAI & Storage",
+    "roadmap": "Learn collections, schemas, index types, and similarity search queries in Milvus.",
+    "project_idea": "Replace in-memory embedding search with a local Milvus Lite collection.",
+    "resume_tip": "Scaled vector similarity search by indexing document embeddings in Milvus."
+  },
+  {
+    "skill": "faiss",
+    "category": "GenAI & Storage",
+    "roadmap": "Learn FlatL2, IVF, HNSW indexes, vector normalization, and fast CPU similarity search.",
+    "project_idea": "Index your career knowledge base with FAISS for sub-millisecond retrieval.",
+    "resume_tip": "Accelerated semantic document retrieval using FAISS dense vector indexing."
+  },
+  {
+    "skill": "chromadb",
+    "category": "GenAI & Storage",
+    "roadmap": "Understand persistent collections, metadata filters, and custom embedding functions.",
+    "project_idea": "Persist job description embeddings in ChromaDB to avoid recomputing vectors.",
+    "resume_tip": "Built persistent local vector storage using ChromaDB for RAG document retrieval."
+  },
+  {
+    "skill": "llm",
+    "category": "GenAI & ML",
+    "roadmap": "Study tokenization, prompting techniques (few-shot, CoT), structured outputs, and evaluation.",
+    "project_idea": "Evaluate LLM-generated resume feedback on faithfulness and relevance.",
+    "resume_tip": "Integrated Large Language Models with structured JSON outputs for automated career recommendations."
+  },
+  {
+    "skill": "hugging face",
+    "category": "GenAI & NLP",
+    "roadmap": "Master AutoTokenizer, AutoModel, pipelines, Datasets library, and Model Hub.",
+    "project_idea": "Benchmark two Sentence-Transformers models from Hugging Face on resume matching.",
+    "resume_tip": "Integrated pre-trained Hugging Face transformer models for semantic similarity scoring."
+  },
+  {
+    "skill": "pytorch",
+    "category": "Deep Learning",
+    "roadmap": "Cover tensors, autograd, nn.Module, DataLoaders, and fine-tuning loops.",
+    "project_idea": "Fine-tune a small transformer model for resume section classification.",
+    "resume_tip": "Leveraged PyTorch-backed transformer models for dense semantic text representation and scoring."
+  },
+  {
+    "skill": "tensorflow",
+    "category": "Deep Learning",
+    "roadmap": "Learn Keras Sequential/Functional APIs, tf.data pipelines, and model export (SavedModel).",
+    "project_idea": "Train a text classification model for job category prediction using Keras.",
+    "resume_tip": "Built and evaluated deep learning NLP classifiers using TensorFlow and Keras."
+  },
+  {
+    "skill": "scikit-learn",
+    "category": "Data Science & ML",
+    "roadmap": "Master Pipelines, ColumnTransformer, TF-IDF, cross-validation, and classification metrics.",
+    "project_idea": "Train a logistic regression classifier predicting strong vs weak resume alignment.",
+    "resume_tip": "Applied Scikit-Learn TF-IDF vectorization and cosine similarity within a hybrid ML pipeline."
+  },
+  {
+    "skill": "machine learning",
+    "category": "Data Science & AI",
+    "roadmap": "Master train/test splits, cross-validation, feature engineering, scikit-learn, and evaluation metrics.",
+    "project_idea": "Add a salary or job-fit classifier trained on labeled resume-JD pairs.",
+    "resume_tip": "Engineered a 3-layer hybrid ML scoring engine combining canonical normalization, embeddings, and TF-IDF."
+  },
+  {
+    "skill": "deep learning",
+    "category": "AI & ML",
+    "roadmap": "Understand backpropagation, CNNs/RNNs, attention mechanism, and Transformer architecture.",
+    "project_idea": "Compare classical TF-IDF matching with deep transformer embeddings across 20 sample JDs.",
+    "resume_tip": "Applied Transformer-based deep learning architectures to semantic text matching tasks."
+  },
+  {
+    "skill": "nlp",
+    "category": "Data Science & AI",
+    "roadmap": "Master tokenization, lemmatization, TF-IDF, NER, and transformer embeddings.",
+    "project_idea": "Extract structured entities (years of experience, degrees, skills) automatically from resumes.",
+    "resume_tip": "Developed end-to-end NLP pipelines combining rule-based normalization with transformer embeddings."
+  },
+  {
+    "skill": "mlops",
+    "category": "ML Engineering",
+    "roadmap": "Learn experiment tracking (MLflow), model versioning, data drift, and CI/CD for ML.",
+    "project_idea": "Log matcher scoring weights and benchmark results in MLflow.",
+    "resume_tip": "Implemented MLOps practices including reproducible environments, automated testing, and experiment tracking."
+  },
+  {
+    "skill": "mlflow",
+    "category": "ML Engineering",
+    "roadmap": "Learn tracking URIs, logging params/metrics/artifacts, and Model Registry.",
+    "project_idea": "Track hybrid scoring weight experiments (50/35/15 vs 60/30/10) inside MLflow.",
+    "resume_tip": "Tracked ML experiments, model parameters, and evaluation metrics using MLflow."
+  },
+  {
+    "skill": "airflow",
+    "category": "Data Engineering",
+    "roadmap": "Learn DAGs, operators, scheduling, retries, and task dependencies.",
+    "project_idea": "Schedule a daily DAG that scrapes job postings and updates your skill trend report.",
+    "resume_tip": "Automated ETL pipelines using Apache Airflow to ingest and normalize job market data."
+  },
+  {
+    "skill": "kafka",
+    "category": "Data Engineering",
+    "roadmap": "Understand topics, producers, consumers, partitions, and event-driven architecture.",
+    "project_idea": "Stream new job listings through a Kafka topic into your matcher service.",
+    "resume_tip": "Designed event-driven ingestion pipelines using Apache Kafka for real-time document processing."
+  },
+  {
+    "skill": "pyspark",
+    "category": "Data Engineering",
+    "roadmap": "Learn Spark DataFrames, lazy evaluation, partitioning, joins, and UDF optimization.",
+    "project_idea": "Process a large CSV of 100k+ job postings in PySpark to count top skill frequencies.",
+    "resume_tip": "Processed large-scale unstructured job posting datasets using distributed PySpark pipelines."
+  },
+  {
+    "skill": "dbt",
+    "category": "Data Engineering",
+    "roadmap": "Master staging/mart SQL models, Jinja macros, schema tests, and documentation.",
+    "project_idea": "Transform raw resume-match logs into analytics-ready tables using dbt.",
+    "resume_tip": "Built modular, tested SQL transformation pipelines using dbt for career analytics reporting."
+  },
+  {
+    "skill": "etl",
+    "category": "Data Engineering",
+    "roadmap": "Learn extract-transform-load patterns, incremental loads, idempotency, and data validation.",
+    "project_idea": "Build a clean ETL script turning raw PDFs into normalized JSON skill records.",
+    "resume_tip": "Engineered idempotent ETL pipelines to parse, clean, and normalize unstructured resume documents."
+  },
+  {
+    "skill": "sql",
+    "category": "Databases",
+    "roadmap": "Master JOINs, window functions, CTEs, indexing, and query execution plans.",
+    "project_idea": "Store match reports in PostgreSQL and write SQL analytics for top missing skills.",
+    "resume_tip": "Wrote optimized SQL queries with CTEs and window functions to analyze job-skill demand trends."
+  },
+  {
+    "skill": "postgresql",
+    "category": "Databases",
+    "roadmap": "Learn schema design, constraints, JSONB columns, indexing, and pgvector extension.",
+    "project_idea": "Enable pgvector in PostgreSQL to store both user metadata and document embeddings.",
+    "resume_tip": "Modeled relational and vector data in PostgreSQL using JSONB and pgvector for unified search."
+  },
+  {
+    "skill": "mysql",
+    "category": "Databases",
+    "roadmap": "Understand InnoDB, indexes, transactions, ACID properties, and slow-query optimization.",
+    "project_idea": "Build a normalized MySQL schema for users, resumes, JDs, and match history.",
+    "resume_tip": "Designed normalized relational schemas and optimized indexed queries in MySQL."
+  },
+  {
+    "skill": "mongodb",
+    "category": "Databases",
+    "roadmap": "Master document modeling, aggregation pipelines, and compound indexes.",
+    "project_idea": "Store parsed resume JSON documents and flexible JD schemas in MongoDB.",
+    "resume_tip": "Designed flexible NoSQL document schemas in MongoDB for semi-structured resume storage."
+  },
+  {
+    "skill": "dbms",
+    "category": "Computer Science",
+    "roadmap": "Review normalization (1NF–3NF), ACID transactions, concurrency control, and B-Tree indexing.",
+    "project_idea": "Document the ER diagram and normalization choices for your portal's database.",
+    "resume_tip": "Applied DBMS normalization and indexing principles to ensure data integrity and fast lookups."
+  },
+  {
+    "skill": "data structures",
+    "category": "Computer Science",
+    "roadmap": "Master hash maps, sets, trees, graphs, heaps, and Big-O complexity analysis.",
+    "project_idea": "Optimize skill-alias matching using pre-indexed hash sets and trie-style lookups.",
+    "resume_tip": "Utilized hash sets and efficient lookup structures for O(1) canonical skill matching."
+  },
+  {
+    "skill": "power bi",
+    "category": "Data Analytics",
+    "roadmap": "Learn Power Query, star-schema modeling, DAX measures, and interactive dashboards.",
+    "project_idea": "Export match report JSONs to CSV and build a skill-gap analytics dashboard in Power BI.",
+    "resume_tip": "Built interactive Power BI dashboards with DAX measures to track hiring trends and skill gaps."
+  },
+  {
+    "skill": "tableau",
+    "category": "Data Analytics",
+    "roadmap": "Learn calculated fields, LOD expressions, interactive filters, and dashboard storytelling.",
+    "project_idea": "Visualize matched vs missing skills across multiple target roles in Tableau.",
+    "resume_tip": "Created executive-ready Tableau visualizations highlighting workforce skill-gap distributions."
+  },
+  {
+    "skill": "pandas",
+    "category": "Data Science & AI",
+    "roadmap": "Master groupby, merges, pivot tables, missing-value handling, and vectorized ops.",
+    "project_idea": "Clean and aggregate 1,000+ job descriptions to discover the top 20 requested AI skills.",
+    "resume_tip": "Processed and cleaned large-scale job description datasets using Pandas and NumPy."
+  },
+  {
+    "skill": "numpy",
+    "category": "Data Science & AI",
+    "roadmap": "Learn ndarray broadcasting, vectorized math, linear algebra, and dot products.",
+    "project_idea": "Implement cosine similarity directly using NumPy dot products and norms.",
+    "resume_tip": "Used vectorized NumPy operations for efficient embedding similarity computations."
+  },
+  {
+    "skill": "streamlit",
+    "category": "Frontend & Data Apps",
+    "roadmap": "Learn caching (@st.cache_resource), session state, layouts, charts, and file uploaders.",
+    "project_idea": "Cache your Sentence-Transformers model with @st.cache_resource for instant reloads.",
+    "resume_tip": "Built an interactive ML analytics dashboard using Streamlit with real-time charts and JSON exports."
+  },
+  {
+    "skill": "react",
+    "category": "Frontend Engineering",
+    "roadmap": "Master components, props, hooks (useState/useEffect), routing, and API integration.",
+    "project_idea": "Build a modern React frontend that consumes your FastAPI resume-matching endpoints.",
+    "resume_tip": "Developed responsive single-page applications in React integrated with RESTful AI backends."
+  },
+  {
+    "skill": "pytest",
+    "category": "Testing & QA",
+    "roadmap": "Learn fixtures, parametrized tests, mocking, and coverage reports.",
+    "project_idea": "Write unit tests covering skill normalization, TF-IDF edge cases, and FastAPI endpoints.",
+    "resume_tip": "Automated unit and API integration testing with Pytest to maintain reliable ML pipelines."
+  },
+  {
+    "skill": "git",
+    "category": "Software Engineering",
+    "roadmap": "Master branching, pull requests, rebasing, conflict resolution, and meaningful commits.",
+    "project_idea": "Maintain a clean GitHub repo with feature branches, PRs, and a detailed README.",
+    "resume_tip": "Collaborated using Git workflows (feature branching, PR reviews, CI checks) for maintainable codebases."
+  },
+  {
+    "skill": "cybersecurity",
+    "category": "Security",
+    "roadmap": "Learn OWASP Top 10, input sanitization, JWT security, secrets management, and HTTPS.",
+    "project_idea": "Sanitize uploaded resume filenames, restrict file sizes, and move keys to .env.",
+    "resume_tip": "Applied secure coding practices including input validation, file sanitization, and secret management."
+  },
+  {
+    "skill": "autocad",
+    "category": "Mechanical & Civil Engineering",
+    "roadmap": "Master 2D drafting, layers, blocks, dimensioning, and plot layouts.",
+    "project_idea": "Complete assembly and orthographic drawing set for a gearbox housing.",
+    "resume_tip": "Drafted 25+ manufacturing-ready 2D CAD drawings adhering to GD&T standards."
+  },
+  {
+    "skill": "solidworks",
+    "category": "Mechanical Engineering",
+    "roadmap": "Learn parametric part modeling, assemblies, mates, and basic FEA simulation.",
+    "project_idea": "Design and stress-test a drone frame or suspension arm in SolidWorks.",
+    "resume_tip": "Engineered parametric CAD assemblies and reduced simulated stress concentration by 18%."
+  },
+  {
+    "skill": "staad pro",
+    "category": "Civil Engineering",
+    "roadmap": "Model RCC beams, columns, wind/seismic loads, and foundation design checks.",
+    "project_idea": "Analyze and design a G+4 commercial building frame in STAAD.Pro.",
+    "resume_tip": "Performed structural load analysis and optimized reinforcement detailing for a G+4 frame."
+  },
+  {
+    "skill": "financial modeling",
+    "category": "Finance",
+    "roadmap": "Build 3-statement models, DCF valuation, sensitivity tables, and comps in Excel.",
+    "project_idea": "Create an equity research DCF model for a listed company.",
+    "resume_tip": "Built dynamic 3-statement and DCF valuation models with scenario sensitivity analysis."
+  },
+  {
+    "skill": "seo",
+    "category": "Marketing",
+    "roadmap": "Cover technical SEO, keyword clustering, on-page audits, and Search Console tracking.",
+    "project_idea": "Audit a live niche site and execute a 30-day content and internal linking plan.",
+    "resume_tip": "Executed technical and on-page SEO audits to improve organic search visibility."
+  },
+  {
+    "skill": "hr analytics",
+    "category": "HR",
+    "roadmap": "Track attrition, time-to-hire, offer acceptance rate, and cohort dashboards.",
+    "project_idea": "Build an employee turnover and hiring funnel dashboard from sample HRIS data.",
+    "resume_tip": "Tracked attrition and funnel KPIs to standardize structured hiring scorecards."
+  }
+]
