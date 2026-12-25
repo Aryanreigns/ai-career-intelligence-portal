@@ -12,6 +12,21 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 load_dotenv(Path(__file__).resolve().parents[2] / ".env")
 
 
+def _get_secret(key: str, default: str | None = None) -> str | None:
+    """Read config from environment variables first, then Streamlit secrets."""
+    val = os.getenv(key)
+    if val:
+        return val
+    try:
+        import streamlit as st
+
+        if key in st.secrets:
+            return str(st.secrets[key])
+    except Exception:
+        pass
+    return default
+
+
 def _format_rag_context(rag_guidance: list[dict[str, Any]] | None, limit: int = 5) -> str:
     if not rag_guidance:
         return "No local JSON guide matches found."
@@ -33,11 +48,11 @@ def generate_tailored_coaching(
     jd_text: str = "",
 ) -> str | None:
     load_dotenv(Path(__file__).resolve().parents[2] / ".env")
-    api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
+    api_key = _get_secret("GEMINI_API_KEY") or _get_secret("GOOGLE_API_KEY")
     if not api_key:
         return None
 
-    model_name = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model_name = _get_secret("GEMINI_MODEL", "gemini-2.5-flash")
     missing = [s.strip() for s in (missing_skills or []) if str(s).strip()]
     context_text = _format_rag_context(rag_guidance, limit=5)
 
