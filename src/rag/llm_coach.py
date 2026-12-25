@@ -52,7 +52,7 @@ def generate_tailored_coaching(
         st.error("API key not found in os.getenv or st.secrets. Check key name: GEMINI_API_KEY")
         return None
 
-    model_name = _get_secret("GEMINI_MODEL", "gemini-2.5-flash")
+    model_name = _get_secret("GEMINI_MODEL", "gemini-3.5-flash-lite")
     missing = [s.strip() for s in (missing_skills or []) if str(s).strip()]
     context_text = _format_rag_context(rag_guidance, limit=5)
 
