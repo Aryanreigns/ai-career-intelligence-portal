@@ -2,7 +2,7 @@
 
 An end-to-end resume-to-Job Description (JD) matcher and RAG-powered career coach built with **Python, Streamlit, Sentence Transformers, scikit-learn, and Gemini**.
 
-> **Live Demo:** `[Add Streamlit Cloud URL here]`
+> **Live Demo:** [AI Career Intelligence Portal](https://career-intelligence-ai123.streamlit.app)
 
 ## Features
 - **3-Layer Hybrid Resume–JD Matcher:** Combines canonical skill normalization, semantic embeddings, and TF-IDF similarity.
