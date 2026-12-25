@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 from typing import Any
 
+import streamlit as st
 from dotenv import load_dotenv
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
@@ -18,8 +19,6 @@ def _get_secret(key: str, default: str | None = None) -> str | None:
     if val:
         return val
     try:
-        import streamlit as st
-
         if key in st.secrets:
             return str(st.secrets[key])
     except Exception:
@@ -50,6 +49,7 @@ def generate_tailored_coaching(
     load_dotenv(Path(__file__).resolve().parents[2] / ".env")
     api_key = _get_secret("GEMINI_API_KEY") or _get_secret("GOOGLE_API_KEY")
     if not api_key:
+        st.error("API key not found in os.getenv or st.secrets. Check key name: GEMINI_API_KEY")
         return None
 
     model_name = _get_secret("GEMINI_MODEL", "gemini-2.5-flash")
@@ -95,5 +95,5 @@ def generate_tailored_coaching(
         )
         return result.strip() if result else None
     except Exception as e:
-        print(f"[LLM Coach Error] {type(e).__name__}: {e}")
+        st.error(f"LLM Error: {type(e).__name__}: {e}")
         return None
