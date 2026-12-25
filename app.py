@@ -1,6 +1,9 @@
 import difflib
 import json
 import os
+import re
+import altair as alt
+import pandas as pd
 import streamlit as st
 
 st.set_page_config(
@@ -37,6 +40,13 @@ def _load_core_modules():
     retrieve_career_guidance,
     generate_tailored_coaching,
 ) = _load_core_modules()
+
+
+def _clean_plain_bullets(text: str) -> str:
+    cleaned = re.sub(r"\*\*(.*?)\*\*", r"\1", text or "")
+    cleaned = re.sub(r"(?m)^\s*[\*\-]\s+", "• ", cleaned)
+    return cleaned.strip()
+
 
 st.title("🎯 AI Career Intelligence Portal")
 st.caption(
@@ -106,6 +116,7 @@ if analyze_btn:
                 report.get("missing_skills", []),
                 rag_guidance,
                 jd_text,
+                resume_text=resume_text,
             )
             if llm_coaching:
                 report["llm_coaching"] = llm_coaching
@@ -140,16 +151,28 @@ if report:
     st.progress(min(max(score / 100, 0.0), 1.0))
 
     st.markdown("#### Score Breakdown Comparison")
-    chart_data = {
-        "Component": ["Skill (50%)", "Semantic (35%)", "TF-IDF (15%)", "Final Hybrid"],
-        "Score (%)": [
-            report["skill_match_score"],
-            report["semantic_similarity"],
-            report["tfidf_similarity"],
-            report["final_match_score"],
-        ],
-    }
-    st.bar_chart(data=chart_data, x="Component", y="Score (%)")
+    chart_df = pd.DataFrame(
+        {
+            "Component": ["Skill (50%)", "Semantic (35%)", "TF-IDF (15%)", "Final Hybrid"],
+            "Score (%)": [
+                report["skill_match_score"],
+                report["semantic_similarity"],
+                report["tfidf_similarity"],
+                report["final_match_score"],
+            ],
+        }
+    )
+    bar_chart = (
+        alt.Chart(chart_df)
+        .mark_bar(cornerRadiusEnd=4)
+        .encode(
+            x=alt.X("Score (%):Q", scale=alt.Scale(domain=[0, 100])),
+            y=alt.Y("Component:N", sort=None, axis=alt.Axis(labelLimit=200)),
+            tooltip=["Component", "Score (%)"],
+        )
+        .properties(height=180)
+    )
+    st.altair_chart(bar_chart, use_container_width=True)
 
     c_match, c_miss = st.columns(2)
     with c_match:
@@ -217,6 +240,8 @@ if report:
             )
         elif isinstance(llm_coaching, dict):
             suggested_bullets = "\n".join(llm_coaching.get("resume_bullets", []))
+
+        suggested_bullets = _clean_plain_bullets(suggested_bullets)
 
         d1, d2 = st.columns(2)
         with d1:
